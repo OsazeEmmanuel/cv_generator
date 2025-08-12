@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="row">
+                    <h1>{{user_profile.name}}</h1>
+                </div>
+                <div class="row">
+                    <h4>{{user_profile.email}}</h4>
+                </div>
+                <div class="row">
+                    <h5>{{user_profile.phone}}</h5>
+                </div>
+                <hr><br>
+            </div>
+            <div class="row">
+                <h5>Summary:</h5>
+                {{user_profile.summmary}}
+            </div><hr><br>
+            <div class="row">
+                <h5>Work Experience:</h5>
+                {{user_profile.work_experience}}
+            </div><hr><br>
+            <div class="row">
+                <h5>Education</h5>
+                {{user_profile.education}}
+            </div><hr><br>
+            <div class="row">
+                <h5>Skills:</h5>
+                {{user_profile.skills}}
+            </div><hr><br>
+        </div>
+    </div>
+</body>
+</html>
